@@ -2,7 +2,7 @@
 
 ## Contacts
 
-Telegram - https://t.me/balovvv
+Telegram - https://t.me/balov_anton
 
-Mail - balov_anton@mail.ru
+Mail - anton.balov.work@gmail.com
 
